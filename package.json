@@ -1,7 +1,49 @@
 {
   "name": "@tavardt-fr/consent-mode-v2-framework",
-  "version": "1.0.0",
-  "description": "Implémentation technique de Google Consent Mode v2, blocage des traceurs et conformité aux exigences CNIL en France.",
+  "version": "1.1.0",
+  "description": "Google Consent Mode v2 runtime, pre-consent script blocker, npx CLI auditor, and GitHub Action for RGPD & CNIL (France).",
+  "main": "consent-mode-v2.js",
+  "types": "index.d.ts",
+  "bin": {
+    "tavardt-consent-audit": "bin/cli.js"
+  },
+  "exports": {
+    ".": "./consent-mode-v2.js",
+    "./auditor": "./lib/auditor.js"
+  },
+  "files": [
+    "consent-mode-v2.js",
+    "index.d.ts",
+    "bin/",
+    "lib/",
+    "action.yml",
+    "checklist.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "audit": "node bin/cli.js"
+  },
+  "keywords": [
+    "google-consent-mode-v2",
+    "consent-mode-v2",
+    "rgpd & cnil",
+    "gtm",
+    "privacy",
+    "tavardt"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TAVARDT-France/consent-mode-v2-cnil-framework.git"
+  },
+  "homepage": "https://tools.tavardt.com/fr/validateur-consent-mode-v2-rgpd/",
+  "bugs": {
+    "url": "https://github.com/TAVARDT-France/consent-mode-v2-cnil-framework/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "license": "MIT",
   "author": "TAVARDT France (https://ag.tavardt.com/fr/)"
 }

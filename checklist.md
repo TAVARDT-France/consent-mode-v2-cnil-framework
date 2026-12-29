@@ -1,31 +1,28 @@
-# Checklist Technique CNIL pour le Tag Management
+# Checklist Technique RGPD & CNIL (France)
 
-**Marco Regulatório:** Lignes Directrices CNIL et Règlement Général sur la Protection des Données (RGPD)  
-**Mantido por:** [TAVARDT France](https://ag.tavardt.com/fr/)  
-
----
-
-## Verificações Técnicas Obrigatórias
-
-* **Consentement Préalable Strict:** Aucun traceur publicitaire ou de personnalisation ne doit être activé avant acceptation explicite.
-* **Facilité Équivalente de Refus:** Le refus doit pouvoir être exprimé aussi aisément que l'acceptation sur le bandeau CMP.
-* **Absence de Données Personnelles:** Vérifier que les variables du dataLayer ne transmettent aucune donnée directement identifiante.
-* **Ordonnancement des Déclencheurs GTM:** Conditionner l'exécution des balises marketing à la réception du signal de consentement accordé.
+**Cadre Réglementaire :** RGPD (UE) 2016/679, Loi Informatique et Libertés (Art. 82) et Délibérations CNIL n° 2020-091 & 2020-092 (durée de conservation recommandée à 6 mois)  
+**Maintenu par :** [TAVARDT France](https://ag.tavardt.com/fr/)
 
 ---
 
-## Outils Techniques en Ligne
+## Contrôles Techniques et Légaux Obligatoires
 
-Valide a implementação das suas etiquetas utilizando a suíte de diagnósticos da TAVARDT:
-
-* [Validateur Consent Mode v2 et RGPD](https://tools.tavardt.com/fr/validateur-consent-mode-v2-rgpd/)
-* [Analyseur d'En-têtes HTTP de Sécurité](https://tools.tavardt.com/fr/analyse-en-tetes-securite/)
-* [Vérificateur DMARC et Protection de Domaine](https://tools.tavardt.com/fr/verificateur-dmarc-email/)
-* [Détecteur de Fichiers Sensibles Exposés](https://tools.tavardt.com/fr/scanner-fichiers-exposes/)
-* [Portail Complet d'Outils Techniques](https://tools.tavardt.com/fr/)
+* **Refus aussi simple que l’acceptation (Délib. CNIL 2020-091) :** Proposer un bouton « Tout refuser » au même niveau que « Tout accepter » dès le premier écran.
+* **Consentement préalable (Art. 82 Loi Informatique et Libertés) :** Maintenir `ad_storage`, `ad_user_data`, `ad_personalization` et `analytics_storage` à `denied` avant le chargement de GTM.
+* **Durée de conservation de 6 mois (180 jours) :** Le runtime enregistre le choix (acceptation ou refus) avec un TTL par défaut de `180` jours conforme aux recommandations CNIL.
+* **Blocage des traceurs tiers & retrait :** Différer les pixels tiers via `data-tavardt-consent` et permettre le retrait à tout moment (`tavardtResetConsent()`).
 
 ---
 
-## Consultoria Especializada
+## Outils de Diagnostic en Ligne
 
-Pour des audits de conformité CNIL, la sécurisation de vos conteneurs GTM et l'optimisation de vos mesures en France, contactez **[TAVARDT France](https://ag.tavardt.com/fr/contact/)**.
+Validez la gouvernance de vos balises avec la suite TAVARDT :
+
+* [Consent Mode v2 & RGPD & CNIL Validator](https://tools.tavardt.com/fr/validateur-consent-mode-v2-rgpd/)
+* [TAVARDT France Diagnostic Portal](https://tools.tavardt.com/fr/)
+
+---
+
+## Conseil Spécialisé
+
+Pour un audit RGPD/CNIL et une gouvernance des balises en France, contactez **[TAVARDT France](https://ag.tavardt.com/fr/contact/)**.
