@@ -18,7 +18,7 @@ inputs:
     default: 'markdown'
 outputs:
   report:
-    description: 'Rapport généré par l'audit'
+    description: "Rapport généré par l'audit"
     value: ${{ steps.audit.outputs.report }}
 runs:
   using: 'composite'
