@@ -1,24 +1,24 @@
 name: 'TAVARDT: Consent Mode v2 & RGPD & CNIL Auditor'
-description: 'Audits URLs or HTML files for Google Consent Mode v2, pre-consent pixel blocking, and RGPD & CNIL compliance.'
+description: 'Audite des URL ou HTML pour Consent Mode v2, blocage de pixels et conformité RGPD/CNIL.'
 author: 'TAVARDT'
 branding:
   icon: 'shield'
   color: 'blue'
 inputs:
   target:
-    description: 'Production/staging URL or local HTML file path to audit'
+    description: 'URL de production/staging ou chemin du fichier HTML local à auditer'
     required: true
   strict:
-    description: 'Fail the workflow if score is below 80'
+    description: 'Faire échouer le workflow si le score est inférieur à 80'
     required: false
     default: 'true'
   format:
-    description: 'Output format: scorecard, markdown, or json'
+    description: 'Format de sortie : scorecard, markdown ou json'
     required: false
     default: 'markdown'
 outputs:
   report:
-    description: 'Generated audit report'
+    description: 'Rapport généré par l'audit'
     value: ${{ steps.audit.outputs.report }}
 runs:
   using: 'composite'

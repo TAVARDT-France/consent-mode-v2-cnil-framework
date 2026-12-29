@@ -1,7 +1,7 @@
 {
   "name": "@tavardt-fr/consent-mode-v2-framework",
   "version": "1.1.0",
-  "description": "Google Consent Mode v2 runtime, pre-consent script blocker, npx CLI auditor, and GitHub Action for RGPD & CNIL (France).",
+  "description": "Runtime Google Consent Mode v2, blocage préalable de scripts, auditeur CLI npx et GitHub Action pour RGPD et CNIL (France).",
   "main": "consent-mode-v2.js",
   "types": "index.d.ts",
   "bin": {
