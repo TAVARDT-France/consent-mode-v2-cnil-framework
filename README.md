@@ -132,6 +132,30 @@ npm test
 
 ***
 
+## 5. Foire Aux Questions (FAQ Juridique & Technique en France)
+
+### 1. Pourquoi la durée de conservation par défaut est-elle fixée à 180 jours (6 mois) ?
+
+Conformément aux lignes directrices de la CNIL (Délibérations n° 2020-091 et n° 2020-092), la durée de conservation du choix de l’utilisateur (consentement comme refus) est recommandée à 6 mois (`DEFAULT_TTL_DAYS = 180`).
+
+### 2. Le Consent Mode v2 dispense-t-il du bouton « Tout refuser » au premier niveau ?
+
+Non. L’article 82 de la Loi Informatique et Libertés et la CNIL imposent qu’il soit aussi simple de refuser que d’accepter dès le premier écran. Ce runtime bloque techniquement les balises tant que le choix n’est pas exprimé.
+
+### 3. Google Analytics bénéficie-t-il de l’exemption CNIL avec ce framework ?
+
+Par défaut, Google Analytics ne remplit pas l’ensemble des critères stricts d’exemption CNIL (absence de recoupement inter-sites et transfert encadré) ; c’est pourquoi `analytics_storage` démarre strictement à `denied`.
+
+### 4. Comment bloquer les pixels tiers (Meta, TikTok, Hotjar) avant le consentement ?
+
+Déclarez ces scripts avec `type="text/plain" data-tavardt-consent="marketing"`. Ils ne seront injectés et exécutés qu’après `window.tavardtUpdateConsent({ marketing: true })`.
+
+### 5. Comment auditer un site français avant la mise en production ?
+
+Lancez `npx @tavardt-fr/consent-mode-v2-framework https://votre-site.fr --strict` ou activez la GitHub Action dans vos Pull Requests pour vérifier l’ordre GTM et l’absence de fuites de pixels.
+
+***
+
 ## Liens Utiles
 
 * **Validateur Web Gratuit (Navigateur):** https://tools.tavardt.com/fr/validateur-consent-mode-v2-rgpd/
