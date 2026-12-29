@@ -18,8 +18,8 @@
 
 Validez la gouvernance de vos balises avec la suite TAVARDT :
 
-* [Consent Mode v2 & RGPD & CNIL Validator](https://tools.tavardt.com/fr/validateur-consent-mode-v2-rgpd/)
-* [TAVARDT Diagnostic Portal](https://tools.tavardt.com/fr/)
+* [Validateur Consent Mode v2 & RGPD & CNIL](https://tools.tavardt.com/fr/validateur-consent-mode-v2-rgpd/)
+* [TAVARDT Portail de Diagnostic](https://tools.tavardt.com/fr/)
 
 ---
 

@@ -10,7 +10,7 @@ function printHelp() {
 TAVARDT: Auditeur Consent Mode v2 & RGPD & CNIL
 
 Utilisation :
-  npx @tavardt-fr/consent-mode-v2-framework <url-or-html-file> [options]
+  npx @tavardt-fr/consent-mode-v2-framework <url-ou-fichier.html> [options]
 
 Options :
   --json       Sortie structurée en JSON

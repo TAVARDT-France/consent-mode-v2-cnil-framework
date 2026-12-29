@@ -7,11 +7,16 @@
 # Framework Consent Mode v2 & RGPD & CNIL (`@tavardt-fr/consent-mode-v2-framework`)
 
 [![CI](https://github.com/TAVARDT-France/consent-mode-v2-cnil-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/TAVARDT-France/consent-mode-v2-cnil-framework/actions/workflows/ci.yml)
-[![TAVARDT Web Validator](https://img.shields.io/badge/TAVARDT-Web%20Validator-1e00ff.svg)](https://tools.tavardt.com/fr/validateur-consent-mode-v2-rgpd/)
+[![TAVARDT Validateur Web](https://img.shields.io/badge/TAVARDT-Validateur%20Web-1e00ff.svg)](https://tools.tavardt.com/fr/validateur-consent-mode-v2-rgpd/)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-RGPD (UE) 2016/679, Loi Informatique et Libertés (Art. 82) et Délibérations CNIL n° 2020-091 & 2020-092 (durée de conservation recommandée à 6 mois): zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
+RGPD (UE) 2016/679, Loi Informatique et Libertés (Art. 82) et Délibérations CNIL n° 2020-091 & 2020-092 (durée de conservation recommandée à 6 mois): runtime JavaScript sans dépendances + **Auditeur CLI via `npx`** + **GitHub Action**.
+
+## Exigences Réglementaires Locales
+
+" + "
+".join(f"* {it}" for it in r['checklist_items']) + "
 
 ***
 
@@ -87,7 +92,7 @@ Les pixels sans support natif Consent Mode doivent utiliser `type="text/plain"` 
 
 ```html
 <script type="text/plain" data-tavardt-consent="marketing">
-  fbq('init', 'YOUR_PIXEL_ID');
+  fbq('init', 'VOTRE_PIXEL_ID');
   fbq('track', 'PageView');
 </script>
 ```
