@@ -1,6 +1,6 @@
-name: 'TAVARDT France — Consent Mode v2 & RGPD & CNIL Auditor'
+name: 'TAVARDT: Consent Mode v2 & RGPD & CNIL Auditor'
 description: 'Audits URLs or HTML files for Google Consent Mode v2, pre-consent pixel blocking, and RGPD & CNIL compliance.'
-author: 'TAVARDT France'
+author: 'TAVARDT'
 branding:
   icon: 'shield'
   color: 'blue'

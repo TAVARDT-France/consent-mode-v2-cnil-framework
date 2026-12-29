@@ -7,7 +7,7 @@ const { auditHtml, auditUrl, formatMarkdown } = require('../lib/auditor');
 
 function printHelp() {
   console.log(`
-TAVARDT France — Auditeur Consent Mode v2 & RGPD & CNIL
+TAVARDT: Auditeur Consent Mode v2 & RGPD & CNIL
 
 Utilisation :
   npx @tavardt-fr/consent-mode-v2-framework <url-or-html-file> [options]
@@ -29,11 +29,11 @@ function printScorecard(report) {
   const bar = '#'.repeat(barFilled) + '-'.repeat(20 - barFilled);
   console.log('');
   console.log('==============================================================');
-  console.log('  TAVARDT France — Auditeur Consent Mode v2 & RGPD & CNIL');
+  console.log('  TAVARDT: Auditeur Consent Mode v2 & RGPD & CNIL');
   console.log('==============================================================');
   console.log(`  Cible:  ${report.url}`);
   console.log(`  Score:   [${bar}] ${report.score}/100 (Note ${report.grade})`);
-  console.log(`  Statut:  ${report.compliant ? "CONFORME (>= 80)" : "ATTENTION — RISQUE CNIL / ADS (< 80)"}`);
+  console.log(`  Statut:  ${report.compliant ? "CONFORME (>= 80)" : "ATTENTION: RISQUE CNIL / ADS (< 80)"}`);
   console.log('--------------------------------------------------------------');
   for (const c of report.checks) {
     const badge = c.passed ? '[OK]   ' : '[FAIL] ';

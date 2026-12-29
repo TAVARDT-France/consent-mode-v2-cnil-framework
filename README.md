@@ -11,7 +11,7 @@
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-RGPD (UE) 2016/679, Loi Informatique et Libertés (Art. 82) et Délibérations CNIL n° 2020-091 & 2020-092 (durée de conservation recommandée à 6 mois) — zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
+RGPD (UE) 2016/679, Loi Informatique et Libertés (Art. 82) et Délibérations CNIL n° 2020-091 & 2020-092 (durée de conservation recommandée à 6 mois): zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
 
 ***
 
@@ -27,7 +27,7 @@ npx @tavardt-fr/consent-mode-v2-framework https://ag.tavardt.com/fr/
 
 ```text
 ==============================================================
-  TAVARDT France — Auditeur Consent Mode v2 & RGPD & CNIL
+  TAVARDT: Auditeur Consent Mode v2 & RGPD & CNIL
 ==============================================================
   Cible:  https://ag.tavardt.com/fr/
   Score:   [####################] 100/100 (Note A+)

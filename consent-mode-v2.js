@@ -1,9 +1,3 @@
-/**
- * Consent Mode v2 & RGPD & CNIL Framework | TAVARDT France
- * Technical Standard: RGPD (UE) 2016/679, Loi Informatique et Libertés (Art. 82) et Délibérations CNIL n° 2020-091 & 2020-092 (durée de conservation recommandée à 6 mois)
- * Engineered by TAVARDT (https://ag.tavardt.com/fr/)
- */
-
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) {
     module.exports = factory(root);

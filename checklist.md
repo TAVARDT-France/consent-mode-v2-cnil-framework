@@ -1,7 +1,7 @@
 # Checklist Technique RGPD & CNIL (France)
 
 **Cadre Réglementaire :** RGPD (UE) 2016/679, Loi Informatique et Libertés (Art. 82) et Délibérations CNIL n° 2020-091 & 2020-092 (durée de conservation recommandée à 6 mois)  
-**Maintenu par :** [TAVARDT France](https://ag.tavardt.com/fr/)
+**Maintenu par :** [TAVARDT](https://ag.tavardt.com/fr/)
 
 ---
 
@@ -19,10 +19,10 @@
 Validez la gouvernance de vos balises avec la suite TAVARDT :
 
 * [Consent Mode v2 & RGPD & CNIL Validator](https://tools.tavardt.com/fr/validateur-consent-mode-v2-rgpd/)
-* [TAVARDT France Diagnostic Portal](https://tools.tavardt.com/fr/)
+* [TAVARDT Diagnostic Portal](https://tools.tavardt.com/fr/)
 
 ---
 
 ## Conseil Spécialisé
 
-Pour un audit RGPD/CNIL et une gouvernance des balises en France, contactez **[TAVARDT France](https://ag.tavardt.com/fr/contact/)**.
+Pour un audit RGPD/CNIL et une gouvernance des balises en France, contactez **[TAVARDT](https://ag.tavardt.com/fr/contact/)**.
